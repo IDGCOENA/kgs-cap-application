@@ -1,0 +1,14 @@
+<mvc:View xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" controllerName="project1.controller.View1" displayBlock="true">
+    <Page id="page" title="{i18n>title}">
+        <content>
+            <TextArea rows="20" id="responseArea" value="{responseModel>/TEXT}" editable="false" width="90%" class="sapUiSmallMarginBeginEnd"/>
+
+            <Text text="Enter Prompt:" id="text2" class="sapUiSmallMarginBeginEnd"/>
+            
+            <TextArea rows="3" id="area1" cols="60" value="{/promptValue}" class="sapUiSmallMarginBeginEnd"/>
+
+            <Button text="Unstructured Data" id="button0" press="on_submit_unstructured" class="sapUiSmallMarginBeginEnd"/>
+            <Button text="Structured Data" id="button1" press="on_submit_structured" class="sapUiSmallMarginBeginEnd"/>
+        </content>
+    </Page>
+</mvc:View>

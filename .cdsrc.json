@@ -1,0 +1,30 @@
+{
+    "cdsc":{
+      "beta": {
+        "vectorType": true
+      }
+    },
+    "requires": {
+      "PROVIDER_AI_CORE_DESTINATION_HUB": {
+          "kind": "rest",
+          "credentials": {
+              "destination": "PROVIDER_AI_CORE_DESTINATION_HUB",
+              "requestTimeout": "300000"
+          }
+      },
+      "PROVIDER_OPENAI_CORE_DESTINATION": {
+        "kind": "rest",
+        "credentials": {
+            "destination": "PROVIDER_OPENAI_CORE_DESTINATION",
+            "requestTimeout": "300000"
+        }
+      },
+      "kg_microservice": {
+        "kind": "rest",
+        "credentials": {
+            "url": "<INSERT APPLICATION ROUTE OF MICROSERVICE HERE>",
+            "requestTimeout": "300000"
+        }
+      }
+    }
+  }
