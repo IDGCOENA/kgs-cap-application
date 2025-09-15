@@ -1,1 +1,64 @@
-/* Enter your custom styles here */
+.outerVBox {
+    height: 100vh !important;
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    max-width: 1200px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    box-sizing: border-box !important;
+    padding: 1rem !important;
+}
+
+.mainVBox {
+    width: 100% !important;
+    max-width: 900px !important;
+    flex-grow: 1 !important;
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+.myResponseArea {
+    height: 50vh !important;
+    min-height: 200px !important;
+    max-height: 400px !important;
+    overflow-y: auto !important;
+    resize: none !important;
+    box-sizing: border-box !important;
+    background-color: #f9f9f9 !important;
+}
+
+.promptArea {
+    width: 100% !important;
+    height: 10vh !important;
+    min-height: 50px !important;
+    max-height: 100px !important;
+    overflow-y: auto !important;
+    resize: none !important;
+    box-sizing: border-box !important;
+}
+
+.buttonHBox {
+    flex-wrap: wrap !important;
+    margin-top: 1rem !important;
+}
+
+.buttonHBox > button {
+    margin-bottom: 0.5rem !important;
+}
+
+#text2 {
+    white-space: nowrap !important;
+}
+
+@media (max-width: 600px) {
+    .mainVBox {
+        width: 95% !important;
+    }
+    #text2 {
+        font-size: 0.9rem !important;
+    }
+    .buttonHBox > button {
+        width: 100% !important;
+    }
+}
