@@ -15,6 +15,10 @@ sap.ui.define([
 					TEXT : null,
 				});
 				this.getView().setModel(responseModel,"responseModel");
+				const promptModel = new JSONModel({
+					promptValue : "",
+				});
+				this.getView().setModel(promptModel);
 			},
 			
 			on_submit_unstructured: async function() {
