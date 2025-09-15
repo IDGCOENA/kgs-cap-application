@@ -1,14 +1,52 @@
-<mvc:View xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" controllerName="project1.controller.View1" displayBlock="true">
+<mvc:View
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    controllerName="project1.controller.View1"
+    displayBlock="true">
     <Page id="page" title="{i18n>title}">
         <content>
-            <TextArea rows="20" id="responseArea" value="{responseModel>/TEXT}" editable="false" width="90%" class="sapUiSmallMarginBeginEnd"/>
-
-            <Text text="Enter Prompt:" id="text2" class="sapUiSmallMarginBeginEnd"/>
-            
-            <TextArea rows="3" id="area1" cols="60" value="{/promptValue}" class="sapUiSmallMarginBeginEnd"/>
-
-            <Button text="Unstructured Data" id="button0" press="on_submit_unstructured" class="sapUiSmallMarginBeginEnd"/>
-            <Button text="Structured Data" id="button1" press="on_submit_structured" class="sapUiSmallMarginBeginEnd"/>
+            <VBox
+                id="outerVBox"
+                alignItems="Center"
+                class="sapUiSmallMargin outerVBox"
+                fitContainer="true">
+                <VBox
+                    id="mainVBox"
+                    width="75%"
+                    class="sapUiSmallMargin mainVBox"
+                    fitContainer="true">
+                    <TextArea
+                        id="responseArea"
+                        value="{responseModel>/TEXT}"
+                        editable="false"
+                        width="100%"
+                        class="sapUiSmallMarginBottom myResponseArea" />
+                    <Text
+                        id="text2"
+                        text="Enter Prompt:"
+                        class="sapUiSmallMarginBottom" />
+                    <TextArea
+                        id="area1"
+                        value="{/promptValue}"
+                        width="100%"
+                        class="sapUiSmallMarginBottom promptArea" />
+                    <HBox
+                        id="buttonHBox"
+                        class="sapUiSmallMarginBottom buttonHBox"
+                        justifyContent="Start"
+                        wrap="Wrap">
+                        <Button
+                            id="button0"
+                            text="Unstructured Data"
+                            press="on_submit_unstructured"
+                            class="sapUiTinyMarginEnd" />
+                        <Button
+                            id="button1"
+                            text="Structured Data"
+                            press="on_submit_structured" />
+                    </HBox>
+                </VBox>
+            </VBox>
         </content>
     </Page>
 </mvc:View>
